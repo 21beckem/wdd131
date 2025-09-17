@@ -1,0 +1,37 @@
+body {
+    background-color: #ddd;
+    font-size: 20px;
+}
+#content {
+    max-width: 60%;
+    margin: 40px auto;
+    border: 2px solid black;
+    padding: 40px;
+}
+h1, h2, p {
+    text-align: center;
+}
+h1 {
+    letter-spacing: 5px;
+}
+p {
+    color: #035F9C;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+}
+.list {
+    list-style-type: none;
+}
+#topics {
+    width: 55%;
+    margin: 0 auto;
+}
+hr {
+    height: 3px;
+    width: 80%;
+    background-color: #035F9C;
+    margin: 70px auto;
+}
