@@ -24,4 +24,16 @@ if (true) {
     console.log(local_var);  // works
 }
 console.log(global_var);     // works
-console.log(local_var);      // error
+// console.log(local_var);      // error
+
+
+let selectElem = document.getElementById('webdevlist');
+selectElem.addEventListener('change', function(){
+    let codeValue = selectElem.value;
+    console.log(codeValue);
+
+    document.getElementById('topics').querySelectorAll('h2').forEach(h2 => {
+        h2.style.color = 'unset';
+    })
+    document.getElementById(codeValue).style.color = 'red';
+});
